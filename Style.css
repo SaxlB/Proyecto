@@ -1,0 +1,474 @@
+/* Se trata de un reseteo de las indicaciones predeterminadas de un navegador para que el estilo no tenga complicaciones */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: Times New Roman, sans-serif;
+  background-color: #f2f2f5;
+  display: flex;
+  flex-direction: column;
+}
+
+/*Se trata del espacio superior de la pagina y da diseño a la barra menu */
+
+.encabezado {
+  color: #ffffff;
+  background-color: #1d1d1f;
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 10px solid gray; /* borde de color gris que da diseño y contraste con el contenido de la página */
+}
+
+.barra-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 50px;
+}
+
+.barra-menu li {
+  list-style: none;
+}
+
+.lista-enlaces {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 60px;
+}
+
+.barra-menu li a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+.barra-menu li a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  transition: all 0.3s ease;
+}
+
+.logo-enlace {
+  text-decoration: none;
+}
+
+.nombre-marca {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/*Contenido principal que incluimos en nuestra pagina*/
+
+main {
+  background-color: #ffffff;
+  flex: 1;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+main:hover {
+  box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+  transition: box-shadow 0.4s ease;
+}
+
+/*Banner de la seccion de inicio*/
+
+.banner-inicio {
+  background: linear-gradient(135deg, #1D1D1F, #2F2F2F);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.banner-inicio h1 {
+  font-size: 2.8em;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.banner-inicio p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  color: #dcdcdc;
+}
+
+.btn-principal {
+  display: inline-block;
+  background-color: #4A90E2; /* azul  */
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-principal:hover {
+  background-color: #357ABD;
+  transform: translateY(-2px);
+}
+
+/*Parte historica y filosofica de la marca */
+
+.historia, .filosofia {
+  background-color: #f2f2f5;
+  padding: 50px 20px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.historia h2, .filosofia h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #1d1d1f;
+  text-align: center;
+}
+
+.historia p, .filosofia p {
+  font-size: 1.05em;
+  color: #333;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Parte de las innovaciones que se han dado a traves del tiempo */
+
+.innovaciones {
+  background-color: #ffffff;
+  padding: 50px 20px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.innovaciones h2 {
+  font-size: 2em;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #1d1d1f;
+}
+
+.innovaciones ul {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.innovaciones li {
+  font-size: 1.05em;
+  margin-bottom: 12px;
+  color: #555;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.innovaciones li:hover {
+  color: #4A90E2; /* resalta en azul al pasar el mouse */
+}
+
+/*Da diseño al apartado que muestra productos destacados para su compra*/
+.productos {
+  display: flex;
+  justify-content: center;    
+  align-items: flex-start;    
+  gap: 40px;                  
+  flex-wrap: nowrap;        
+  padding: 40px 0;
+}
+
+.producto {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  width: 280px;
+  min-height: 380px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.producto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.producto h3 {
+  margin-top: 10px;
+  font-size: 1.2em;
+  color: #1d1d1f;
+}
+
+.producto p {
+  color: #555;
+  font-size: 0.95em;
+  margin: 10px 0;
+}
+
+/*Mensaje emergente de "Añadido al carrito*/
+.mensaje-carrito {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4A90E2; /* azul  */
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+.mensaje-carrito.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/*Modifica el tamaño de las imagenes y les da forma*/
+.imagenes h3 {
+  padding: 15px 25px;
+}
+.imagenes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+.imagen{
+  border-radius: 10px;
+  height: 200px;
+  width: 300px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.imagen:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+
+
+/* Formulario de Contacto */
+
+.formulario {
+  padding-bottom: 6px;
+  padding-top: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #CCC;
+  box-shadow: 1px 1px 3px #00000015;
+  transition: border 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: skyblue;
+}
+
+.Mensaje {
+  background-color: lightblue;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.Mensaje:hover {
+  background-color: blue;
+}
+
+.Compra {
+  background-color: #FFD700;
+  color: #2F2F2F;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.Compra:hover {
+  background-color: #E5C100;
+}
+
+/*Es la parte inferior de la página y coloca su diseño*/
+
+.pie-pagina {
+  background-color: #1d1d1f;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  width: 100%;
+  border-top: 10px solid gray; /* Borde de color gris que da un toque de diseño al sitio*/
+}
+
+/* Ajustes del codigo y diseño de la página para que se pueda ver en dispositivos moviles como pc */
+
+@media (max-width: 1024px) {
+  .barra-menu {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .lista-enlaces {
+    padding: 0;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  main {
+    max-width: 90%;
+    padding: 30px;
+  }
+
+  .productos {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .producto {
+    width: 45%;
+    height: auto;
+  }
+
+  .imagen {
+    height: 180px;
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .encabezado {
+    padding: 15px 0;
+  }
+
+  .barra-menu {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 20px;
+  }
+
+  .lista-enlaces {
+    flex-direction: column;
+    padding: 0;
+    gap: 10px;
+  }
+
+  .nombre-marca {
+    font-size: 20px;
+  }
+
+  main {
+    max-width: 95%;
+    margin: 20px auto;
+    padding: 25px;
+  }
+
+  .productos {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .producto {
+    width: 90%;
+    height: auto;
+  }
+
+  .producto img {
+    height: 150px;
+  }
+  .banner-inicio {
+    padding: 50px 15px;
+  }
+  .banner-inicio h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+  }
+  .banner-inicio p {
+    font-size: 1em;
+    margin-bottom: 25px;
+  }
+  .imagen {
+    height: 150px;
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .nombre-marca {
+    font-size: 18px;
+  }
+
+  .producto h3 {
+    font-size: 1em;
+  }
+
+  .producto p {
+    font-size: 0.9em;
+  }
+
+  .producto img {
+    height: 130px;
+  }
+}
